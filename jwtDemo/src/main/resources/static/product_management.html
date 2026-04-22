@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Management</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card">
+        <div class="badge">Catalog Control Center</div>
+        <div class="topbar">
+          <h2>Product Management</h2>
+          <button class="btn btn-secondary" style="width: auto; padding: 8px 12px;" onclick="window.location.href='/admin_home.html'">
+            Back
+          </button>
+        </div>
+        <div class="title-note">Connected to ProductController endpoints</div>
+
+        <form class="section stack" onsubmit="addProduct(event)">
+          <h3>Add New Product</h3>
+          <input id="addName" placeholder="Name" required />
+          <input id="addDescription" placeholder="Description" required />
+          <input id="addPrice" type="number" placeholder="Price" required />
+          <input id="addPhotoUrl" placeholder="Photo URL" />
+          <button class="btn btn-primary" type="submit">Add Product</button>
+        </form>
+
+        <form class="section stack" onsubmit="searchProduct(event)">
+          <h3>Search Product</h3>
+          <input id="searchId" type="number" placeholder="Product ID" required />
+          <button class="btn btn-secondary" type="submit">Search</button>
+        </form>
+
+        <div class="section stack">
+          <h3>View All Products</h3>
+          <button class="btn btn-secondary" type="button" onclick="viewAllProducts()">Load All</button>
+        </div>
+
+        <form class="section stack" onsubmit="updateProduct(event)">
+          <h3>Update Product</h3>
+          <input id="updateId" type="number" placeholder="Product ID" required />
+          <input id="updateName" placeholder="Name" required />
+          <input id="updateDescription" placeholder="Description" required />
+          <input id="updatePrice" type="number" placeholder="Price" required />
+          <input id="updatePhotoUrl" placeholder="Photo URL" />
+          <button class="btn btn-secondary" type="submit">Update Product</button>
+        </form>
+
+        <form class="section stack" onsubmit="deleteProduct(event)">
+          <h3>Delete Product</h3>
+          <input id="deleteId" type="number" placeholder="Product ID" required />
+          <button class="btn btn-secondary" type="submit">Delete Product</button>
+        </form>
+
+        <div class="section">
+          <h3>Products</h3>
+          <div id="productsTable"></div>
+        </div>
+
+        <div id="productMessage" class="message"></div>
+        <button class="btn btn-secondary" onclick="logout()">Logout</button>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+    <script>
+      checkProtectedAccess("productMessage");
+    </script>
+  </body>
+</html>

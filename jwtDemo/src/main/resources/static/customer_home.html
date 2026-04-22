@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customer Home</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card narrow">
+        <div class="badge">Customer Zone</div>
+        <div class="topbar">
+          <h2>Customer Home</h2>
+          <button class="btn btn-secondary" style="width: auto; padding: 8px 12px;" onclick="logout()">
+            Logout
+          </button>
+        </div>
+        <p>Welcome to your shopping dashboard and account area.</p>
+        <div id="customerMessage" class="message"></div>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+    <script>
+      checkProtectedAccess("customerMessage");
+    </script>
+  </body>
+</html>

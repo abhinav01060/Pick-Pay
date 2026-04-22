@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Home</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card">
+        <div class="badge">Admin Workspace</div>
+        <div class="topbar">
+          <h2>Admin Home</h2>
+          <button class="btn btn-secondary" style="width: auto; padding: 8px 12px;" onclick="logout()">
+            Logout
+          </button>
+        </div>
+        <p>Select an admin module.</p>
+        <div class="menu-list">
+          <a class="menu-link" href="/product_management.html">Product Management</a>
+          <a class="menu-link" href="#" onclick="showComingSoon(event)">User Management</a>
+        </div>
+        <div id="adminMessage" class="message"></div>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+    <script>
+      checkProtectedAccess("adminMessage");
+    </script>
+  </body>
+</html>

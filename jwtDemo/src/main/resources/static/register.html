@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card narrow">
+        <div class="badge">Create Merchant Account</div>
+        <h2>Create Account</h2>
+        <p>Register with name, username and password (minimum 6 chars).</p>
+        <form class="stack" onsubmit="registerUser(event)">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" required />
+          </div>
+          <div>
+            <label for="username">Username</label>
+            <input id="username" required />
+          </div>
+          <div>
+            <label for="password">Password</label>
+            <input id="password" type="password" minlength="6" required />
+          </div>
+          <button class="btn btn-primary" type="submit">Register</button>
+        </form>
+        <div id="registerMessage" class="message"></div>
+        <div class="hint">
+          Already have an account? <a href="/login.html">Login</a>
+        </div>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
